@@ -1,0 +1,4 @@
+{
+  "text": "string - required, the source text to process",
+  "target_language": "string - optional ISO code, e.g., fr, hi, ur"
+}
